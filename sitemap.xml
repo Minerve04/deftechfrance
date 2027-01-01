@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://deftechfrance.fr/</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://deftechfrance.fr/annuaire.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://deftechfrance.fr/entreprendre.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq></url>
   <url><loc>https://deftechfrance.fr/mentions-legales.html</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://deftechfrance.fr/secteur/vehicules-terrestres-mobilite.html</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://deftechfrance.fr/secteur/autres-technologies-de-defense.html</loc><changefreq>weekly</changefreq></url>
